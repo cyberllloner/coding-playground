@@ -9,7 +9,7 @@ No roadmap. No pressure. Just things I break, fix, and occasionally ship.
 
 - Small things over big things
 - Working beats perfect
-- Every experiment gets a README, even a one-liner
+- Every experiment gets a README
 
 ## 💡 The idea
 
